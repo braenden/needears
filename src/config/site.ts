@@ -8,7 +8,7 @@ export const site = {
   contactEmail: "contact@needears.com",
   githubUrl: "https://github.com/braenden/needears",
   // "Last updated" on the terms.
-  legalUpdated: "19 November 2026",
+  legalUpdated: "28 November 2026",
   // "Last updated" on the privacy policy.
   privacyUpdated: "19 November 2026",
 } as const;
